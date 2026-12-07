@@ -1,4 +1,4 @@
-<h1>I'm Cannon Byrd (known online as KayDox64) and I'm an Computer Science Student at CBC, Looking to become a cyber security expert.
+<h1>I'm Cannon Byrd (known online as KayDox64), a Computer Science Student at CBC, Looking to become a cybersecurity expert.
 
 <h2>Section 1:</h2>
 
