@@ -1,37 +1,27 @@
 <h1>I'm Cannon Byrd (known online as KayDox64), a Computer Science Student at CBC, Looking to become a cybersecurity expert.
 
-<h2>Section 1:</h2>
+<h2>About Me:</h2>
+TEST
+<h2>What I learned in CS101:</h2>
 
-- <b>TEST</b>
+- <b>Using Technology to Change the World</b>
   - TEST
-- <b>TEST</b>
+- <b>Computer Parts</b>
   - TEST
-- <b>TEST</b>
+- <b>The Internet</b>
   - TEST
-- <b>TEST</b>
+- <b>Application Software</b>
   - TEST
+- <b>System Software</b>
+  - TEST
+- <b>System Evaluation</b>
+  - TEST
+- <b>Connecting Computer Devices</b>
+  - TEST
+- <b>Digital Media</b>
+  - TEST
+- <b>System Security</b>
+  - TEST
+<h2>Master Summary:</h2>
 
-<h2>Section 2:</h2>
-
-- TEST
-- TEST
-- TEST
-- TEST
-- TEST
-
-<h2>Section 3:</h2>
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+TEST
