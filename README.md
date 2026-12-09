@@ -1,6 +1,6 @@
 <h1>Cannon Byrd – Computer Science Student</h1>
 
-[Home](#about-me) | [Modules](#What-I-learned-in-CS101) | [Master Summary](#Master-Summary)
+[About Me](#about-me) | [What I learned in CS101](#What-I-learned-in-CS101) | [Master Summary](#Master-Summary)
 <h2 id="about-me">About Me:</h2>
 My name is Cannon Byrd, and I'm a Computer Science Student at Columbia Basin College majoring in Computer Science, With the goal of getting a career in Cybersecurity. Outside of that, I enjoy designing game modifications, composing music covers and arrangements, and writing original music. I like using my computer skills to design synths for digital workstations like FL Studio.
 <h2 id="What-I-learned-in-CS101">What I learned in CS101:</h2>
