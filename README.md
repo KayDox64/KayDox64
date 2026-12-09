@@ -12,9 +12,9 @@ My name is Cannon Byrd (known online as KayDox64), a Computer Science Student at
 - <b>Application Software</b>
   - This module focused on software you would install on your computer, such as tools like Adobe and MS Office, or video games and entertainment. The skill lab for this module was the [Microsoft PowerPoint Showcase](https://www.mediafire.com/file/42hqjis4822otsq/Microsoft_PowerPoint_Showcare-_How_to_use_FL_STUDIO-4.pptx/file). (This file was too big to host on GitHub, so it is on Mediafire instead.)
 - <b>System Software</b>
-  - This module focused on Software that comes pre-installed on your system for system operations, such as BIOS, Control Panel, Operating system, Interface types, and task managers. The skill lab for this module was the []().
+  - This module focused on Software that comes pre-installed on your system for system operations, such as BIOS, Control Panel, Operating system, Interface types, and task managers. The skill lab for this module was the [AI Comparison Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/AI%20Comparison%20Audit-5.docx).
 - <b>System Evaluation</b>
-  - This module focused on how to properly evaluate your system and understand what is going on within it, so you can diagnose issues when something goes wrong. For example, if a laptop overheats while playing a game, given that the GPU is spec'd by the manufacturer, you can conclude the issue is most likely related to the fan. The skill lab for this module was the []().
+  - This module focused on how to properly evaluate your system and understand what is going on within it, so you can diagnose issues when something goes wrong. For example, if a laptop overheats while playing a game, given that the GPU is spec'd by the manufacturer, you can conclude the issue is most likely related to the fan. The skill lab for this module was the [Hardware Audit and Compatibility Report](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Hardware%20Audit%20and%20Compatibility%20Report-6.docx).
 - <b>Connecting Computer Devices</b>
   - This module focused on how computers connect to other devices such as keyboards, mice, webcams, and other accessories thanks to device drivers. The skill lab for this module was the []().
 - <b>Digital Media</b>
