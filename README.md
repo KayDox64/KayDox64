@@ -1,6 +1,6 @@
 <h1>Welcome to my GitHub
 <h2>About Me:</h2>
-My name is Cannon Byrd, and I'm a Computer Science Student at Columbia Basin College majoring in Cyber Security. Outside of that, Outside of that, I enjoy designing game modifications, composing music covers and arrangements, and writing original music. I like using my computer skills to design synths for digital workstations like FL Studio.
+My name is Cannon Byrd, and I'm a Computer Science Student at Columbia Basin College majoring in Cyber Security. Outside of that, I enjoy designing game modifications, composing music covers and arrangements, and writing original music. I like using my computer skills to design synths for digital workstations like FL Studio.
 <h2>What I learned in CS101:</h2>
   
 - <b>Using Technology to Change the World</b>
