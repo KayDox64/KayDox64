@@ -7,7 +7,7 @@ My name is Cannon Byrd, and I'm a Computer Science student at Columbia Basin Col
 
   [Module 1](#Module-1) | [Module 2](#Module-2) | [Module 3](#Module-3) | [Module 4](#Module-4) | [Module 5](#Module-5) | [Module 6](#Module-6) | [Module 7](#Module-7) | [Module 8](#Module-8) | [Module 9](#Module-9)
 - <b id="Module-1">Module 1: Using Technology to Change the World</b>
-  - This module focused on emerging tech such as AI. I noted that AI has a lot of potential to innovate the tech environment; however, it can also be used maliciously. The skill lab for this module was [Making a QR Code List](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/QR%20code%20assignment-1.docx).
+  - This module focused on emerging tech such as AI, which has a lot of potential to drive innovation in tech; however, it can also be used maliciously. For example, AI can be used for spell checking and sleuthing through large log files, but can also be used to hack and create viruses. That's why understanding how AI works is important in cybersecurity: defenders need to know what attackers are capable of. The skill lab for this module was [Making a QR Code List](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/QR%20code%20assignment-1.docx).
 - <b id="Module-2">Module 2: Computer Parts</b>
   - This module covered all the parts of a computer and how they interacted with each other, such as the CPU, GPU, Motherboard, RAM, and much more. I already knew a lot of it, but I hadn't learned about some things like NPUs, which focus on AI processing. The skill lab for this module was the [Microsoft Word Showcase](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Microsoft%20Word%20Showcase-2.docx).
 - <b id="Module-3">Module 3: The Internet</b>
