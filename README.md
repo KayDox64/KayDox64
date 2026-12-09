@@ -5,7 +5,7 @@
 ![App screenshot](cover_photo.jpeg)
 
 <h2 id="about-me">About Me:</h2>
-My name is Cannon Byrd, and I'm a Computer Science student at Columbia Basin College. My goal is a career in cybersecurity. Outside of that, I enjoy designing game modifications, composing music covers and arrangements, and writing original music. I like using my computer skills to design synths for digital workstations like FL Studio.
+My name is Cannon Byrd, and I'm a Computer Science student at Columbia Basin College. My goal is a career in cybersecurity. Outside of that, I enjoy designing game modifications, composing music covers and arrangements, and writing original music. I like using my computer skills to design synths for digital audio workstations like FL Studio.
 <h2 id="What-I-learned-in-CS101">What I learned in CS101:</h2>
 
   [Module 1](#Module-1) | [Module 2](#Module-2) | [Module 3](#Module-3) | [Module 4](#Module-4) | [Module 5](#Module-5) | [Module 6](#Module-6) | [Module 7](#Module-7) | [Module 8](#Module-8) | [Module 9](#Module-9)
