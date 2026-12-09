@@ -6,23 +6,23 @@ My name is Cannon Byrd, and I'm a Computer Science student at Columbia Basin Col
 <h2 id="What-I-learned-in-CS101">What I learned in CS101:</h2>
 
   [Module 1](#Module-1) | [Module 2](#Module-2) | [Module 3](#Module-3) | [Module 4](#Module-4) | [Module 5](#Module-5) | [Module 6](#Module-6) | [Module 7](#Module-7) | [Module 8](#Module-8) | [Module 9](#Module-9)
-- <b id="Module-1">Using Technology to Change the World</b>
+- <b id="Module-1">Module 1: Using Technology to Change the World</b>
   - This module focused on emerging tech such as AI. I noted that AI has a lot of potential to innovate the tech environment; however, it can also be used maliciously. The skill lab for this module was [Making a QR Code List](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/QR%20code%20assignment-1.docx).
-- <b id="Module-2">Computer Parts</b>
+- <b id="Module-2">Module 2: Computer Parts</b>
   - This module covered all the parts of a computer and how they interacted with each other, such as the CPU, GPU, Motherboard, RAM, and much more. I already knew a lot of it, but I hadn't learned about some things like NPUs, which focus on AI processing. The skill lab for this module was the [Microsoft Word Showcase](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Microsoft%20Word%20Showcase-2.docx).
-- <b id="Module-3">The Internet</b>
+- <b id="Module-3">Module 3: The Internet</b>
   - This module discussed the origin of the internet as a network of networks for the DoD, and how it has evolved into what it is today, focusing on media distribution and e-commerce. The skill lab for this module was the [Microsoft Excel Showcase](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Microsoft%20Excel%20Showcase-3.xlsx).
-- <b id="Module-4">Application Software</b>
+- <b id="Module-4">Module 4: Application Software</b>
   - This module focused on software you would install on your computer, such as tools like Adobe and MS Office, or video games and entertainment. The skill lab for this module was the [Microsoft PowerPoint Showcase](https://github.com/KayDox64/KayDox64/releases/download/Powerpoint/Microsoft.PowerPoint.Showcare.How.to.use.FL.STUDIO-4.pptx).
-- <b id="Module-5">System Software</b>
+- <b id="Module-5">Module 5: System Software</b>
   - This module focused on Software that comes pre-installed on your system for system operations, such as BIOS, Control Panel, Operating system, Interface types, and task managers. The skill lab for this module was the [AI Comparison Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/AI%20Comparison%20Audit-5.docx).
-- <b id="Module-6">System Evaluation</b>
+- <b id="Module-6">Module 6: System Evaluation</b>
   - This module focused on how to properly evaluate your system and understand what is going on within it, so you can diagnose issues when something goes wrong. For example, if a laptop overheats while playing a game, given that the GPU is running within its rated specs, you can conclude the issue is most likely related to the fan. The skill lab for this module was the [Hardware Audit and Compatibility Report](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Hardware%20Audit%20and%20Compatibility%20Report-6.docx).
-- <b id="Module-7">Connecting Computer Devices</b>
+- <b id="Module-7">Module 7: Connecting Computer Devices</b>
   - This module focused on how computers connect to other devices such as keyboards, mice, webcams, and other accessories thanks to device drivers. The skill lab for this module was the [WIFI Speed Test and Security Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/WIFI%20speed%20Audit-7.docx).
-- <b id="Module-8">Digital Media</b>
+- <b id="Module-8">Module 8: Digital Media</b>
   - This module focused on how digital media is distributed across formats, including the internet, and how intellectual property law affects it. The skill lab for this module was the [Digital Footprint and Privacy Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Digital%20Footprint%20and%20Privacy%20Audit-8.docx).
-- <b id="Module-9">System Security</b>
+- <b id="Module-9">Module 9: System Security</b>
   - This module was my favorite, as it focused on system security and all the types of viruses and vulnerabilities a computer can have, and how they are combated. The skill lab for this module was [Cybersecurity Exploration Using AI to Search](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Cybersecurity%20Exploration%20Using%20AI%20to%20Search-9.docx).
 <h2 id=Master-Summary>Master Summary:</h2>
 
