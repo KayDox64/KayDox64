@@ -20,7 +20,7 @@ My name is Cannon Byrd (known online as KayDox64), a Computer Science Student at
 - <b>Digital Media</b>
   - This module focused on how digital media is distributed across formats, including the internet, and how intellectual property law affects it. The skill lab for this module was the [Digital Footprint and Privacy Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Digital%20Footprint%20and%20Privacy%20Audit-8.docx).
 - <b>System Security</b>
-  - This module was my favorite, as it focused on system security and all the types of viruses and vulnerabilities a computer can have, and how they are combated. The skill lab for this module was []().
+  - This module was my favorite, as it focused on system security and all the types of viruses and vulnerabilities a computer can have, and how they are combated. The skill lab for this module was [Cybersecurity Exploration Using AI to Search](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Cybersecurity%20Exploration%20Using%20AI%20to%20Search-9.docx).
 <h2>Master Summary:</h2>
 
 TEST
