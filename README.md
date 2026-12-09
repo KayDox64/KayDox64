@@ -10,7 +10,7 @@ My name is Cannon Byrd (known online as KayDox64), a Computer Science Student at
 - <b>The Internet</b>
   - This module discussed the origin of the internet as a network of networks for the DoD, and how it has evolved into what it is today, focusing on media distribution and e-commerce. The skill lab for this module was the [Microsoft Excel Showcase](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Microsoft%20Excel%20Showcase-3.xlsx).
 - <b>Application Software</b>
-  - This module focused on software you would install on your computer, such as tools like Adobe and MS Office, or video games and entertainment. The skill lab for this module was the [Microsoft PowerPoint Showcase](https://www.mediafire.com/file/42hqjis4822otsq/Microsoft_PowerPoint_Showcare-_How_to_use_FL_STUDIO-4.pptx/file). (This file was too big to host on GitHub, so it is on Mediafire instead.)
+  - This module focused on software you would install on your computer, such as tools like Adobe and MS Office, or video games and entertainment. The skill lab for this module was the [Microsoft PowerPoint Showcase](https://github.com/KayDox64/KayDox64/releases/download/Powerpoint/Microsoft.PowerPoint.Showcare.How.to.use.FL.STUDIO-4.pptx).
 - <b>System Software</b>
   - This module focused on Software that comes pre-installed on your system for system operations, such as BIOS, Control Panel, Operating system, Interface types, and task managers. The skill lab for this module was the [AI Comparison Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/AI%20Comparison%20Audit-5.docx).
 - <b>System Evaluation</b>
