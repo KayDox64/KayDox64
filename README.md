@@ -1,7 +1,9 @@
-<h1>Cannon Byrd – Computer Science Student<h1>
-<h2>About Me:</h2>
-My name is Cannon Byrd, and I'm a Computer Science Student at Columbia Basin College majoring in Computer Science, With the goal of getting a career in Cyber Security. Outside of that, I enjoy designing game modifications, composing music covers and arrangements, and writing original music. I like using my computer skills to design synths for digital workstations like FL Studio.
-<h2>What I learned in CS101:</h2>
+<h1>Cannon Byrd – Computer Science Student</h1>
+
+[Home](#about-me) | [Modules](#What-I-learned-in-CS101) | [Master Summary](#Master-Summary)
+<h2 id="about-me">About Me:</h2>
+My name is Cannon Byrd, and I'm a Computer Science Student at Columbia Basin College majoring in Computer Science, With the goal of getting a career in Cybersecurity. Outside of that, I enjoy designing game modifications, composing music covers and arrangements, and writing original music. I like using my computer skills to design synths for digital workstations like FL Studio.
+<h2 id="What-I-learned-in-CS101">What I learned in CS101:</h2>
   
 - <b>Using Technology to Change the World</b>
   - This module focused on emerging tech such as AI. I noted that AI has a lot of potential to innovate the tech environment; however, it can also be used maliciously. The skill lab for this module was [Making a QR Code List](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/QR%20code%20assignment-1.docx).
@@ -21,7 +23,7 @@ My name is Cannon Byrd, and I'm a Computer Science Student at Columbia Basin Col
   - This module focused on how digital media is distributed across formats, including the internet, and how intellectual property law affects it. The skill lab for this module was the [Digital Footprint and Privacy Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Digital%20Footprint%20and%20Privacy%20Audit-8.docx).
 - <b>System Security</b>
   - This module was my favorite, as it focused on system security and all the types of viruses and vulnerabilities a computer can have, and how they are combated. The skill lab for this module was [Cybersecurity Exploration Using AI to Search](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Cybersecurity%20Exploration%20Using%20AI%20to%20Search-9.docx).
-<h2>Master Summary:</h2>
+<h2 id=Master-Summary>Master Summary:</h2>
 
 <dl>
   <dd>
