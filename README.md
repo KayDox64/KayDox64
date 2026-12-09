@@ -16,9 +16,9 @@ My name is Cannon Byrd (known online as KayDox64), a Computer Science Student at
 - <b>System Evaluation</b>
   - This module focused on how to properly evaluate your system and understand what is going on within it, so you can diagnose issues when something goes wrong. For example, if a laptop overheats while playing a game, given that the GPU is spec'd by the manufacturer, you can conclude the issue is most likely related to the fan. The skill lab for this module was the [Hardware Audit and Compatibility Report](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Hardware%20Audit%20and%20Compatibility%20Report-6.docx).
 - <b>Connecting Computer Devices</b>
-  - This module focused on how computers connect to other devices such as keyboards, mice, webcams, and other accessories thanks to device drivers. The skill lab for this module was the []().
+  - This module focused on how computers connect to other devices such as keyboards, mice, webcams, and other accessories thanks to device drivers. The skill lab for this module was the [WIFI Speed Test and Security Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/WIFI%20speed%20Audit-7.docx).
 - <b>Digital Media</b>
-  - This module focused on how digital media is distributed across formats, including the internet, and how intellectual property law affects it. The skill lab for this module was the []().
+  - This module focused on how digital media is distributed across formats, including the internet, and how intellectual property law affects it. The skill lab for this module was the [Digital Footprint and Privacy Audit](https://github.com/KayDox64/KayDox64/raw/refs/heads/main/Digital%20Footprint%20and%20Privacy%20Audit-8.docx).
 - <b>System Security</b>
   - This module was my favorite, as it focused on system security and all the types of viruses and vulnerabilities a computer can have, and how they are combated. The skill lab for this module was []().
 <h2>Master Summary:</h2>
